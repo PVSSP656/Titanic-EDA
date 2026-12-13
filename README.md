@@ -1,75 +1,52 @@
-# Titanic Exploratory Data Analysis (EDA)
+# Titanic Survival — Exploratory Data Analysis
 
-## 📌 Project Overview
+An exploratory analysis of the Kaggle Titanic passenger dataset, using Python to investigate how survival outcomes varied across passenger characteristics.
 
-This project performs Exploratory Data Analysis (EDA) on the Titanic dataset using Python. The goal is to understand the factors that influenced passenger survival through data cleaning, visualization, and statistical analysis.
+The project focuses on data quality, descriptive statistics, and visual exploration—not on claiming a deployable prediction system.
 
----
+## Questions explored
 
-## 🛠️ Tools & Libraries
+- How did survival differ by passenger sex and passenger class?
+- What patterns appear across age groups and fare ranges?
+- Which variables show relationships with survival in this dataset?
+- How do missing values and feature distributions affect interpretation?
+
+## Analysis workflow
+
+1. Inspect the dataset structure and data types.
+2. Examine missing values and decide how to handle them.
+3. Explore survival rates across selected categorical variables.
+4. Visualize age, fare, and passenger-class distributions.
+5. Inspect relationships among numerical variables.
+
+## Tools
 
 - Python
-- Pandas
-- NumPy
-- Matplotlib
-- Seaborn
+- Pandas and NumPy
+- Matplotlib and Seaborn
 - Jupyter Notebook
 
----
+## Repository contents
 
-## 📂 Dataset
+- `titanic_cleaned_edited.ipynb` — exploratory analysis notebook
+- `train.csv` — training data supplied for the Kaggle Titanic competition
 
-- Titanic training dataset (`train.csv`)
-
----
-
-## 📊 Analysis Performed
-
-- Data inspection
-- Missing value analysis
-- Survival rate analysis
-- Survival by gender
-- Survival by passenger class
-- Age distribution
-- Survival by age groups
-- Survival by fare groups
-- Correlation heatmap
-- Pairplot of numerical features
-
----
-
-## 🔍 Key Insights
-
-- Female passengers had a much higher survival rate than males.
-- First-class passengers had the highest survival rate.
-- Children generally had better survival rates than older passengers.
-- Higher ticket fares were associated with better survival.
-- Passenger class and fare showed noticeable relationships with survival.
-
----
-
-## 🚀 How to Run
-
-1. Clone the repository.
-2. Install the required libraries:
+## Run locally
 
 ```bash
-pip install pandas numpy matplotlib seaborn jupyter
-```
-
-3. Open the notebook:
-
-```bash
+git clone https://github.com/PVSSP656/Titanic-EDA.git
+cd Titanic-EDA
+python -m pip install pandas numpy matplotlib seaborn jupyter
 jupyter notebook titanic_cleaned_edited.ipynb
 ```
 
----
+## Interpretation and limitations
 
-## 📁 Repository Structure
+This is a descriptive analysis of the supplied training dataset. Associations between variables and survival do not establish causation. The dataset reflects a specific historical passenger sample and should not be treated as representative of broader populations.
 
-```
-titanic-eda/
-│── titanic_cleaned_edited.ipynb
-│── train.csv
-└── README.md
-```
+Any imputation, grouping, or filtering decisions in the notebook affect the resulting summaries. Review the notebook cells alongside the plots before relying on an individual finding. The project does not currently claim an independently validated predictive model.
+
+## Author
+
+**P. V. S. Subramanya Prasad**  
+Integrated MSc Mathematics student | Interested in statistical analysis and machine learning
